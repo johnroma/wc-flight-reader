@@ -1,8 +1,8 @@
 {
   "name": "wc-flight-reader",
   "private": false,
-  "version": "0.3.3",
-  "description": "Drop a flight screenshot — get structured itinerary data back.",
+  "version": "0.3.4",
+  "description": "Drop a flight screenshot \u2014 get structured itinerary data back.",
   "author": {
     "name": "John Romani",
     "email": "john@anthood.com"
