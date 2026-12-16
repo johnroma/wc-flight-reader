@@ -1,7 +1,7 @@
 {
   "name": "wc-flight-reader",
   "private": false,
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Drop a flight screenshot \u2014 get structured itinerary data back.",
   "author": {
     "name": "John Romani",
@@ -46,18 +46,23 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "@tanstack/ai": "^0.21.3",
-    "@tanstack/ai-code-mode": "^0.1.20",
-    "@tanstack/ai-code-mode-skills": "^0.1.20",
-    "@tanstack/ai-gemini": "^0.10.10",
-    "@tanstack/ai-isolate-quickjs": "^0.1.20",
-    "@tanstack/ai-openai": "^0.10.0",
+    "@tanstack/ai": "^0.44.1",
+    "@tanstack/ai-code-mode": "^0.3.11",
+    "@tanstack/ai-code-mode-skills": "^0.3.14",
+    "@tanstack/ai-gemini": "^0.23.0",
+    "@tanstack/ai-isolate-quickjs": "0.3.0",
+    "@tanstack/ai-openai": "0.19.0",
     "jsdom": "^29.1.1",
     "lit": "^3.3.3",
-    "typescript": "^6.0.3",
-    "vite": "^8.0.14",
-    "vitest": "^4.1.10",
-    "zod": "^4.4.3"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "@tanstack/ai-openai@0.19.0": {
+      "@tanstack/openai-base": "0.9.12"
+    }
   },
   "peerDependencies": {
     "lit": "^3.0.0"
